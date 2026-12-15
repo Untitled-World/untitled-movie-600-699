@@ -1,0 +1,87 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 4457024,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "ab_gacha_600_mv4-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "ab_gacha_600_mv4-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "ab_gacha_600_mv4-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "ab_gacha_600_mv4-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "ab_gacha_600_mv4-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "ab_gacha_600_mv4-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "ab_gacha_600_mv4-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "ab_gacha_600_mv4-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "ab_gacha_600_mv4-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "ab_gacha_600_mv4-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "ab_gacha_600_mv4-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "ab_gacha_600_mv4-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "ab_gacha_600_mv4-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "ab_gacha_600_mv4-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "ab_gacha_600_mv4-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "ab_gacha_600_mv4-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "ab_gacha_600_mv4-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "ab_gacha_600_mv4-018.usm.bytes"
+    }
+  ]
+}
